@@ -1,0 +1,2500 @@
+[
+  {
+    "id": "r001",
+    "rank": 1,
+    "code": "dk",
+    "bigCode": "d",
+    "smallCode": "k",
+    "main": "口",
+    "variants": []
+  },
+  {
+    "id": "r002",
+    "rank": 2,
+    "code": "jr",
+    "bigCode": "j",
+    "smallCode": "r",
+    "main": "人",
+    "variants": [
+      "亻",
+      ""
+    ]
+  },
+  {
+    "id": "r003",
+    "rank": 3,
+    "code": "ji",
+    "bigCode": "j",
+    "smallCode": "i",
+    "main": "亼",
+    "variants": [
+      "亽"
+    ]
+  },
+  {
+    "id": "r004",
+    "rank": 4,
+    "code": "fi",
+    "bigCode": "f",
+    "smallCode": "i",
+    "main": "一",
+    "variants": [
+      "㇀"
+    ]
+  },
+  {
+    "id": "r005",
+    "rank": 5,
+    "code": "hb",
+    "bigCode": "h",
+    "smallCode": "b",
+    "main": "八",
+    "variants": [
+      "丷",
+      "",
+      "䒑",
+      "",
+      "癶",
+      ""
+    ]
+  },
+  {
+    "id": "r006",
+    "rank": 6,
+    "code": "or",
+    "bigCode": "o",
+    "smallCode": "r",
+    "main": "日",
+    "variants": [
+      "曰",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r007",
+    "rank": 7,
+    "code": "em",
+    "bigCode": "e",
+    "smallCode": "m",
+    "main": "木",
+    "variants": [
+      "朩",
+      ""
+    ]
+  },
+  {
+    "id": "r008",
+    "rank": 8,
+    "code": "us",
+    "bigCode": "u",
+    "smallCode": "s",
+    "main": "手",
+    "variants": [
+      "扌",
+      "龵",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r009",
+    "rank": 9,
+    "code": "ks",
+    "bigCode": "k",
+    "smallCode": "s",
+    "main": "水",
+    "variants": [
+      "氵",
+      "",
+      "",
+      "氺",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r010",
+    "rank": 10,
+    "code": "ns",
+    "bigCode": "n",
+    "smallCode": "s",
+    "main": "十",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r011",
+    "rank": 11,
+    "code": "id",
+    "bigCode": "i",
+    "smallCode": "d",
+    "main": "丶",
+    "variants": [
+      "㇏"
+    ]
+  },
+  {
+    "id": "r012",
+    "rank": 12,
+    "code": "wg",
+    "bigCode": "w",
+    "smallCode": "g",
+    "main": "宀",
+    "variants": [
+      "冖"
+    ]
+  },
+  {
+    "id": "r013",
+    "rank": 13,
+    "code": "gt",
+    "bigCode": "g",
+    "smallCode": "t",
+    "main": "土",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r014",
+    "rank": 14,
+    "code": "lc",
+    "bigCode": "l",
+    "smallCode": "c",
+    "main": "艹",
+    "variants": [
+      "廾",
+      "丌",
+      "艸"
+    ]
+  },
+  {
+    "id": "r015",
+    "rank": 15,
+    "code": "ry",
+    "bigCode": "r",
+    "smallCode": "y",
+    "main": "又",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r016",
+    "rank": 16,
+    "code": "hx",
+    "bigCode": "h",
+    "smallCode": "x",
+    "main": "心",
+    "variants": [
+      "忄",
+      ""
+    ]
+  },
+  {
+    "id": "r017",
+    "rank": 17,
+    "code": "pd",
+    "bigCode": "p",
+    "smallCode": "d",
+    "main": "刀",
+    "variants": [
+      "",
+      "刂",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r018",
+    "rank": 18,
+    "code": "tp",
+    "bigCode": "t",
+    "smallCode": "p",
+    "main": "丿",
+    "variants": [
+      "㇒"
+    ]
+  },
+  {
+    "id": "r019",
+    "rank": 19,
+    "code": "md",
+    "bigCode": "m",
+    "smallCode": "d",
+    "main": "大",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r020",
+    "rank": 20,
+    "code": "sy",
+    "bigCode": "s",
+    "smallCode": "y",
+    "main": "言",
+    "variants": [
+      "讠"
+    ]
+  },
+  {
+    "id": "r021",
+    "rank": 21,
+    "code": "uc",
+    "bigCode": "u",
+    "smallCode": "c",
+    "main": "辶",
+    "variants": []
+  },
+  {
+    "id": "r022",
+    "rank": 22,
+    "code": "vb",
+    "bigCode": "v",
+    "smallCode": "b",
+    "main": "匕",
+    "variants": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r023",
+    "rank": 23,
+    "code": "bn",
+    "bigCode": "b",
+    "smallCode": "n",
+    "main": "女",
+    "variants": []
+  },
+  {
+    "id": "r024",
+    "rank": 24,
+    "code": "ch",
+    "bigCode": "c",
+    "smallCode": "h",
+    "main": "火",
+    "variants": [
+      "",
+      "",
+      "",
+      "",
+      "灬"
+    ]
+  },
+  {
+    "id": "r025",
+    "rank": 25,
+    "code": "ks",
+    "bigCode": "k",
+    "smallCode": "s",
+    "main": "厶",
+    "variants": [
+      "龴",
+      ""
+    ]
+  },
+  {
+    "id": "r026",
+    "rank": 26,
+    "code": "is",
+    "bigCode": "i",
+    "smallCode": "s",
+    "main": "糸",
+    "variants": [
+      "纟"
+    ]
+  },
+  {
+    "id": "r027",
+    "rank": 27,
+    "code": "yx",
+    "bigCode": "y",
+    "smallCode": "x",
+    "main": "小",
+    "variants": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r028",
+    "rank": 28,
+    "code": "vy",
+    "bigCode": "v",
+    "smallCode": "y",
+    "main": "月",
+    "variants": [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r029",
+    "rank": 29,
+    "code": "mk",
+    "bigCode": "m",
+    "smallCode": "k",
+    "main": "冂",
+    "variants": [
+      "凵",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r030",
+    "rank": 30,
+    "code": "te",
+    "bigCode": "t",
+    "smallCode": "e",
+    "main": "阝",
+    "variants": []
+  },
+  {
+    "id": "r031",
+    "rank": 31,
+    "code": "nw",
+    "bigCode": "n",
+    "smallCode": "w",
+    "main": "王",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r032",
+    "rank": 32,
+    "code": "kc",
+    "bigCode": "k",
+    "smallCode": "c",
+    "main": "寸",
+    "variants": []
+  },
+  {
+    "id": "r033",
+    "rank": 33,
+    "code": "pe",
+    "bigCode": "p",
+    "smallCode": "e",
+    "main": "儿",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r034",
+    "rank": 34,
+    "code": "qm",
+    "bigCode": "q",
+    "smallCode": "m",
+    "main": "目",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r035",
+    "rank": 35,
+    "code": "qt",
+    "bigCode": "q",
+    "smallCode": "t",
+    "main": "田",
+    "variants": []
+  },
+  {
+    "id": "r036",
+    "rank": 36,
+    "code": "sl",
+    "bigCode": "s",
+    "smallCode": "l",
+    "main": "力",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r037",
+    "rank": 37,
+    "code": "wb",
+    "bigCode": "w",
+    "smallCode": "b",
+    "main": "冫",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r038",
+    "rank": 38,
+    "code": "nk",
+    "bigCode": "n",
+    "smallCode": "k",
+    "main": "勹",
+    "variants": []
+  },
+  {
+    "id": "r039",
+    "rank": 39,
+    "code": "ob",
+    "bigCode": "o",
+    "smallCode": "b",
+    "main": "贝",
+    "variants": []
+  },
+  {
+    "id": "r040",
+    "rank": 40,
+    "code": "gs",
+    "bigCode": "g",
+    "smallCode": "s",
+    "main": "丨",
+    "variants": [
+      "亅"
+    ]
+  },
+  {
+    "id": "r041",
+    "rank": 41,
+    "code": "hp",
+    "bigCode": "h",
+    "smallCode": "p",
+    "main": "攵",
+    "variants": [
+      "攴"
+    ]
+  },
+  {
+    "id": "r042",
+    "rank": 42,
+    "code": "ae",
+    "bigCode": "a",
+    "smallCode": "e",
+    "main": "㇆",
+    "variants": [
+      "乛",
+      "⺄",
+      "乚",
+      "ヿ",
+      "㇗",
+      "ㄋ",
+      "ㄅ",
+      "の"
+    ]
+  },
+  {
+    "id": "r043",
+    "rank": 43,
+    "code": "xh",
+    "bigCode": "x",
+    "smallCode": "h",
+    "main": "禾",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r044",
+    "rank": 44,
+    "code": "xc",
+    "bigCode": "x",
+    "smallCode": "c",
+    "main": "厂",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r045",
+    "rank": 45,
+    "code": "cs",
+    "bigCode": "c",
+    "smallCode": "s",
+    "main": "尸",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r046",
+    "rank": 46,
+    "code": "il",
+    "bigCode": "i",
+    "smallCode": "l",
+    "main": "立",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r047",
+    "rank": 47,
+    "code": "xd",
+    "bigCode": "x",
+    "smallCode": "d",
+    "main": "",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r048",
+    "rank": 48,
+    "code": "zj",
+    "bigCode": "z",
+    "smallCode": "j",
+    "main": "金",
+    "variants": [
+      "钅",
+      ""
+    ]
+  },
+  {
+    "id": "r049",
+    "rank": 49,
+    "code": "si",
+    "bigCode": "s",
+    "smallCode": "i",
+    "main": "止",
+    "variants": [
+      "",
+      "",
+      "龰",
+      ""
+    ]
+  },
+  {
+    "id": "r050",
+    "rank": 50,
+    "code": "lx",
+    "bigCode": "l",
+    "smallCode": "x",
+    "main": "夕",
+    "variants": []
+  },
+  {
+    "id": "r051",
+    "rank": 51,
+    "code": "ti",
+    "bigCode": "t",
+    "smallCode": "i",
+    "main": "衣",
+    "variants": [
+      "衤",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r052",
+    "rank": 52,
+    "code": "hi",
+    "bigCode": "h",
+    "smallCode": "i",
+    "main": "子",
+    "variants": []
+  },
+  {
+    "id": "r053",
+    "rank": 53,
+    "code": "ru",
+    "bigCode": "r",
+    "smallCode": "u",
+    "main": "竹",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r054",
+    "rank": 54,
+    "code": "zj",
+    "bigCode": "z",
+    "smallCode": "j",
+    "main": "卩",
+    "variants": [
+      "",
+      "㔾"
+    ]
+  },
+  {
+    "id": "r055",
+    "rank": 55,
+    "code": "ug",
+    "bigCode": "u",
+    "smallCode": "g",
+    "main": "工",
+    "variants": []
+  },
+  {
+    "id": "r056",
+    "rank": 56,
+    "code": "mq",
+    "bigCode": "m",
+    "smallCode": "q",
+    "main": "犬",
+    "variants": [
+      "犭"
+    ]
+  },
+  {
+    "id": "r057",
+    "rank": 57,
+    "code": "bj",
+    "bigCode": "b",
+    "smallCode": "j",
+    "main": "彐",
+    "variants": [
+      "",
+      "",
+      "彑",
+      ""
+    ]
+  },
+  {
+    "id": "r058",
+    "rank": 58,
+    "code": "rk",
+    "bigCode": "r",
+    "smallCode": "k",
+    "main": "囗",
+    "variants": [],
+    "label": "框"
+  },
+  {
+    "id": "r059",
+    "rank": 59,
+    "code": "es",
+    "bigCode": "e",
+    "smallCode": "s",
+    "main": "彡",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r060",
+    "rank": 60,
+    "code": "rj",
+    "bigCode": "r",
+    "smallCode": "j",
+    "main": "巾",
+    "variants": []
+  },
+  {
+    "id": "r061",
+    "rank": 61,
+    "code": "zt",
+    "bigCode": "z",
+    "smallCode": "t",
+    "main": "亠",
+    "variants": []
+  },
+  {
+    "id": "r062",
+    "rank": 62,
+    "code": "xg",
+    "bigCode": "x",
+    "smallCode": "g",
+    "main": "广",
+    "variants": []
+  },
+  {
+    "id": "r063",
+    "rank": 63,
+    "code": "ub",
+    "bigCode": "u",
+    "smallCode": "b",
+    "main": "白",
+    "variants": []
+  },
+  {
+    "id": "r064",
+    "rank": 64,
+    "code": "fs",
+    "bigCode": "f",
+    "smallCode": "s",
+    "main": "示",
+    "variants": [
+      "礻"
+    ]
+  },
+  {
+    "id": "r065",
+    "rank": 65,
+    "code": "yc",
+    "bigCode": "y",
+    "smallCode": "c",
+    "main": "车",
+    "variants": [
+      "",
+      "車"
+    ]
+  },
+  {
+    "id": "r066",
+    "rank": 66,
+    "code": "cc",
+    "bigCode": "c",
+    "smallCode": "c",
+    "main": "虫",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r067",
+    "rank": 67,
+    "code": "tj",
+    "bigCode": "t",
+    "smallCode": "j",
+    "main": "斤",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r068",
+    "rank": 68,
+    "code": "hi",
+    "bigCode": "h",
+    "smallCode": "i",
+    "main": "夂",
+    "variants": [
+      "夊"
+    ]
+  },
+  {
+    "id": "r069",
+    "rank": 69,
+    "code": "pm",
+    "bigCode": "p",
+    "smallCode": "m",
+    "main": "米",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r070",
+    "rank": 70,
+    "code": "ln",
+    "bigCode": "l",
+    "smallCode": "n",
+    "main": "廿",
+    "variants": [
+      "龷"
+    ]
+  },
+  {
+    "id": "r071",
+    "rank": 71,
+    "code": "et",
+    "bigCode": "e",
+    "smallCode": "t",
+    "main": "",
+    "variants": []
+  },
+  {
+    "id": "r072",
+    "rank": 72,
+    "code": "qn",
+    "bigCode": "q",
+    "smallCode": "n",
+    "main": "牛",
+    "variants": [
+      "牜",
+      ""
+    ]
+  },
+  {
+    "id": "r073",
+    "rank": 73,
+    "code": "nk",
+    "bigCode": "n",
+    "smallCode": "k",
+    "main": "匚",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r074",
+    "rank": 74,
+    "code": "vs",
+    "bigCode": "v",
+    "smallCode": "s",
+    "main": "山",
+    "variants": []
+  },
+  {
+    "id": "r075",
+    "rank": 75,
+    "code": "ui",
+    "bigCode": "u",
+    "smallCode": "i",
+    "main": "隹",
+    "variants": []
+  },
+  {
+    "id": "r076",
+    "rank": 76,
+    "code": "oj",
+    "bigCode": "o",
+    "smallCode": "j",
+    "main": "几",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r077",
+    "rank": 77,
+    "code": "me",
+    "bigCode": "m",
+    "smallCode": "e",
+    "main": "二",
+    "variants": []
+  },
+  {
+    "id": "r078",
+    "rank": 78,
+    "code": "gg",
+    "bigCode": "g",
+    "smallCode": "g",
+    "main": "高",
+    "variants": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r079",
+    "rank": 79,
+    "code": "pg",
+    "bigCode": "p",
+    "smallCode": "g",
+    "main": "戈",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r080",
+    "rank": 80,
+    "code": "ig",
+    "bigCode": "i",
+    "smallCode": "g",
+    "main": "艮",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r081",
+    "rank": 81,
+    "code": "am",
+    "bigCode": "a",
+    "smallCode": "m",
+    "main": "门",
+    "variants": []
+  },
+  {
+    "id": "r082",
+    "rank": 82,
+    "code": "lf",
+    "bigCode": "l",
+    "smallCode": "f",
+    "main": "方",
+    "variants": []
+  },
+  {
+    "id": "r083",
+    "rank": 83,
+    "code": "by",
+    "bigCode": "b",
+    "smallCode": "y",
+    "main": "云",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r084",
+    "rank": 84,
+    "code": "gs",
+    "bigCode": "g",
+    "smallCode": "s",
+    "main": "士",
+    "variants": []
+  },
+  {
+    "id": "r085",
+    "rank": 85,
+    "code": "ms",
+    "bigCode": "m",
+    "smallCode": "s",
+    "main": "石",
+    "variants": []
+  },
+  {
+    "id": "r086",
+    "rank": 86,
+    "code": "wc",
+    "bigCode": "w",
+    "smallCode": "c",
+    "main": "彳",
+    "variants": [
+      "亍"
+    ]
+  },
+  {
+    "id": "r087",
+    "rank": 87,
+    "code": "af",
+    "bigCode": "a",
+    "smallCode": "f",
+    "main": "丰",
+    "variants": [
+      "",
+      "龶"
+    ]
+  },
+  {
+    "id": "r088",
+    "rank": 88,
+    "code": "wy",
+    "bigCode": "w",
+    "smallCode": "y",
+    "main": "页",
+    "variants": [
+      "頁",
+      ""
+    ]
+  },
+  {
+    "id": "r089",
+    "rank": 89,
+    "code": "pu",
+    "bigCode": "p",
+    "smallCode": "u",
+    "main": "足",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r090",
+    "rank": 90,
+    "code": "ql",
+    "bigCode": "q",
+    "smallCode": "l",
+    "main": "老",
+    "variants": [
+      "耂"
+    ]
+  },
+  {
+    "id": "r091",
+    "rank": 91,
+    "code": "cg",
+    "bigCode": "c",
+    "smallCode": "g",
+    "main": "古",
+    "variants": []
+  },
+  {
+    "id": "r092",
+    "rank": 92,
+    "code": "gy",
+    "bigCode": "g",
+    "smallCode": "y",
+    "main": "羊",
+    "variants": [
+      "",
+      "",
+      "",
+      "芈"
+    ]
+  },
+  {
+    "id": "r093",
+    "rank": 93,
+    "code": "ey",
+    "bigCode": "e",
+    "smallCode": "y",
+    "main": "也",
+    "variants": []
+  },
+  {
+    "id": "r094",
+    "rank": 94,
+    "code": "ts",
+    "bigCode": "t",
+    "smallCode": "s",
+    "main": "疋",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r095",
+    "rank": 95,
+    "code": "ya",
+    "bigCode": "y",
+    "smallCode": "a",
+    "main": "爪",
+    "variants": [
+      "爫"
+    ]
+  },
+  {
+    "id": "r096",
+    "rank": 96,
+    "code": "zk",
+    "bigCode": "z",
+    "smallCode": "k",
+    "main": "可",
+    "variants": []
+  },
+  {
+    "id": "r097",
+    "rank": 97,
+    "code": "qe",
+    "bigCode": "q",
+    "smallCode": "e",
+    "main": "耳",
+    "variants": []
+  },
+  {
+    "id": "r098",
+    "rank": 98,
+    "code": "hf",
+    "bigCode": "h",
+    "smallCode": "f",
+    "main": "夫",
+    "variants": []
+  },
+  {
+    "id": "r099",
+    "rank": 99,
+    "code": "bi",
+    "bigCode": "b",
+    "smallCode": "i",
+    "main": "乂",
+    "variants": [
+      "㐅"
+    ]
+  },
+  {
+    "id": "r100",
+    "rank": 100,
+    "code": "zg",
+    "bigCode": "z",
+    "smallCode": "g",
+    "main": "甘",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r101",
+    "rank": 101,
+    "code": "bv",
+    "bigCode": "b",
+    "smallCode": "v",
+    "main": "聿",
+    "variants": [
+      "肀",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r102",
+    "rank": 102,
+    "code": "nm",
+    "bigCode": "n",
+    "smallCode": "m",
+    "main": "马",
+    "variants": []
+  },
+  {
+    "id": "r103",
+    "rank": 103,
+    "code": "ys",
+    "bigCode": "y",
+    "smallCode": "s",
+    "main": "四",
+    "variants": [
+      "罒"
+    ]
+  },
+  {
+    "id": "r104",
+    "rank": 104,
+    "code": "eq",
+    "bigCode": "e",
+    "smallCode": "q",
+    "main": "欠",
+    "variants": []
+  },
+  {
+    "id": "r105",
+    "rank": 105,
+    "code": "sc",
+    "bigCode": "s",
+    "smallCode": "c",
+    "main": "屮",
+    "variants": [
+      "䶹",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r106",
+    "rank": 106,
+    "code": "dl",
+    "bigCode": "d",
+    "smallCode": "l",
+    "main": "里",
+    "variants": []
+  },
+  {
+    "id": "r107",
+    "rank": 107,
+    "code": "os",
+    "bigCode": "o",
+    "smallCode": "s",
+    "main": "矢",
+    "variants": []
+  },
+  {
+    "id": "r108",
+    "rank": 108,
+    "code": "am",
+    "bigCode": "a",
+    "smallCode": "m",
+    "main": "皿",
+    "variants": []
+  },
+  {
+    "id": "r109",
+    "rank": 109,
+    "code": "cb",
+    "bigCode": "c",
+    "smallCode": "b",
+    "main": "不",
+    "variants": []
+  },
+  {
+    "id": "r110",
+    "rank": 110,
+    "code": "nu",
+    "bigCode": "n",
+    "smallCode": "u",
+    "main": "戊",
+    "variants": [
+      "",
+      "戉"
+    ]
+  },
+  {
+    "id": "r111",
+    "rank": 111,
+    "code": "mh",
+    "bigCode": "m",
+    "smallCode": "h",
+    "main": "户",
+    "variants": [
+      "戶"
+    ]
+  },
+  {
+    "id": "r112",
+    "rank": 112,
+    "code": "ab",
+    "bigCode": "a",
+    "smallCode": "b",
+    "main": "疒",
+    "variants": []
+  },
+  {
+    "id": "r113",
+    "rank": 113,
+    "code": "ej",
+    "bigCode": "e",
+    "smallCode": "j",
+    "main": "见",
+    "variants": []
+  },
+  {
+    "id": "r114",
+    "rank": 114,
+    "code": "sg",
+    "bigCode": "s",
+    "smallCode": "g",
+    "main": "各",
+    "variants": []
+  },
+  {
+    "id": "r115",
+    "rank": 115,
+    "code": "oi",
+    "bigCode": "o",
+    "smallCode": "i",
+    "main": "自",
+    "variants": []
+  },
+  {
+    "id": "r116",
+    "rank": 116,
+    "code": "rs",
+    "bigCode": "r",
+    "smallCode": "s",
+    "main": "殳",
+    "variants": []
+  },
+  {
+    "id": "r117",
+    "rank": 117,
+    "code": "bg",
+    "bigCode": "b",
+    "smallCode": "g",
+    "main": "弓",
+    "variants": []
+  },
+  {
+    "id": "r118",
+    "rank": 118,
+    "code": "oc",
+    "bigCode": "o",
+    "smallCode": "c",
+    "main": "川",
+    "variants": [
+      "",
+      "",
+      "巛",
+      "巜"
+    ]
+  },
+  {
+    "id": "r119",
+    "rank": 119,
+    "code": "vx",
+    "bigCode": "v",
+    "smallCode": "x",
+    "main": "西",
+    "variants": [
+      "覀"
+    ]
+  },
+  {
+    "id": "r120",
+    "rank": 120,
+    "code": "ex",
+    "bigCode": "e",
+    "smallCode": "x",
+    "main": "穴",
+    "variants": []
+  },
+  {
+    "id": "r121",
+    "rank": 121,
+    "code": "pz",
+    "bigCode": "p",
+    "smallCode": "z",
+    "main": "走",
+    "variants": []
+  },
+  {
+    "id": "r122",
+    "rank": 122,
+    "code": "vw",
+    "bigCode": "v",
+    "smallCode": "w",
+    "main": "文",
+    "variants": []
+  },
+  {
+    "id": "r123",
+    "rank": 123,
+    "code": "vj",
+    "bigCode": "v",
+    "smallCode": "j",
+    "main": "己",
+    "variants": []
+  },
+  {
+    "id": "r124",
+    "rank": 124,
+    "code": "yi",
+    "bigCode": "y",
+    "smallCode": "i",
+    "main": "至",
+    "variants": []
+  },
+  {
+    "id": "r125",
+    "rank": 125,
+    "code": "aw",
+    "bigCode": "a",
+    "smallCode": "w",
+    "main": "未",
+    "variants": []
+  },
+  {
+    "id": "r126",
+    "rank": 126,
+    "code": "iy",
+    "bigCode": "i",
+    "smallCode": "y",
+    "main": "幺",
+    "variants": []
+  },
+  {
+    "id": "r127",
+    "rank": 127,
+    "code": "cy",
+    "bigCode": "c",
+    "smallCode": "y",
+    "main": "业",
+    "variants": []
+  },
+  {
+    "id": "r128",
+    "rank": 128,
+    "code": "mb",
+    "bigCode": "m",
+    "smallCode": "b",
+    "main": "巴",
+    "variants": []
+  },
+  {
+    "id": "r129",
+    "rank": 129,
+    "code": "ap",
+    "bigCode": "a",
+    "smallCode": "p",
+    "main": "片",
+    "variants": [
+      "爿",
+      "丬",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r130",
+    "rank": 130,
+    "code": "eg",
+    "bigCode": "e",
+    "smallCode": "g",
+    "main": "干",
+    "variants": []
+  },
+  {
+    "id": "r131",
+    "rank": 131,
+    "code": "vs",
+    "bigCode": "v",
+    "smallCode": "s",
+    "main": "巳",
+    "variants": []
+  },
+  {
+    "id": "r132",
+    "rank": 132,
+    "code": "xy",
+    "bigCode": "x",
+    "smallCode": "y",
+    "main": "音",
+    "variants": []
+  },
+  {
+    "id": "r133",
+    "rank": 133,
+    "code": "kj",
+    "bigCode": "k",
+    "smallCode": "j",
+    "main": "九",
+    "variants": []
+  },
+  {
+    "id": "r134",
+    "rank": 134,
+    "code": "ls",
+    "bigCode": "l",
+    "smallCode": "s",
+    "main": "生",
+    "variants": []
+  },
+  {
+    "id": "r135",
+    "rank": 135,
+    "code": "rq",
+    "bigCode": "r",
+    "smallCode": "q",
+    "main": "七",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r136",
+    "rank": 136,
+    "code": "ty",
+    "bigCode": "t",
+    "smallCode": "y",
+    "main": "用",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r137",
+    "rank": 137,
+    "code": "fq",
+    "bigCode": "f",
+    "smallCode": "q",
+    "main": "且",
+    "variants": []
+  },
+  {
+    "id": "r138",
+    "rank": 138,
+    "code": "gd",
+    "bigCode": "g",
+    "smallCode": "d",
+    "main": "歹",
+    "variants": [
+      "歺",
+      ""
+    ]
+  },
+  {
+    "id": "r139",
+    "rank": 139,
+    "code": "ss",
+    "bigCode": "s",
+    "smallCode": "s",
+    "main": "尚",
+    "variants": [
+      "",
+      "龸"
+    ]
+  },
+  {
+    "id": "r140",
+    "rank": 140,
+    "code": "yy",
+    "bigCode": "y",
+    "smallCode": "y",
+    "main": "酉",
+    "variants": []
+  },
+  {
+    "id": "r141",
+    "rank": 141,
+    "code": "as",
+    "bigCode": "a",
+    "smallCode": "s",
+    "main": "舌",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r142",
+    "rank": 142,
+    "code": "js",
+    "bigCode": "j",
+    "smallCode": "s",
+    "main": "豕",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r143",
+    "rank": 143,
+    "code": "ad",
+    "bigCode": "a",
+    "smallCode": "d",
+    "main": "丁",
+    "variants": []
+  },
+  {
+    "id": "r144",
+    "rank": 144,
+    "code": "lq",
+    "bigCode": "l",
+    "smallCode": "q",
+    "main": "千",
+    "variants": []
+  },
+  {
+    "id": "r145",
+    "rank": 145,
+    "code": "rp",
+    "bigCode": "r",
+    "smallCode": "p",
+    "main": "皮",
+    "variants": []
+  },
+  {
+    "id": "r146",
+    "rank": 146,
+    "code": "km",
+    "bigCode": "k",
+    "smallCode": "m",
+    "main": "母",
+    "variants": []
+  },
+  {
+    "id": "r147",
+    "rank": 147,
+    "code": "xn",
+    "bigCode": "x",
+    "smallCode": "n",
+    "main": "鸟",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r148",
+    "rank": 148,
+    "code": "le",
+    "bigCode": "l",
+    "smallCode": "e",
+    "main": "而",
+    "variants": []
+  },
+  {
+    "id": "r149",
+    "rank": 149,
+    "code": "zv",
+    "bigCode": "z",
+    "smallCode": "v",
+    "main": "羽",
+    "variants": []
+  },
+  {
+    "id": "r150",
+    "rank": 150,
+    "code": "wv",
+    "bigCode": "w",
+    "smallCode": "v",
+    "main": "鱼",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r151",
+    "rank": 151,
+    "code": "al",
+    "bigCode": "a",
+    "smallCode": "l",
+    "main": "六",
+    "variants": []
+  },
+  {
+    "id": "r152",
+    "rank": 152,
+    "code": "rl",
+    "bigCode": "r",
+    "smallCode": "l",
+    "main": "了",
+    "variants": []
+  },
+  {
+    "id": "r153",
+    "rank": 153,
+    "code": "qs",
+    "bigCode": "q",
+    "smallCode": "s",
+    "main": "食",
+    "variants": [
+      "饣"
+    ]
+  },
+  {
+    "id": "r154",
+    "rank": 154,
+    "code": "pi",
+    "bigCode": "p",
+    "smallCode": "i",
+    "main": "弋",
+    "variants": []
+  },
+  {
+    "id": "r155",
+    "rank": 155,
+    "code": "tf",
+    "bigCode": "t",
+    "smallCode": "f",
+    "main": "弗",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r156",
+    "rank": 156,
+    "code": "rf",
+    "bigCode": "r",
+    "smallCode": "f",
+    "main": "非",
+    "variants": []
+  },
+  {
+    "id": "r157",
+    "rank": 157,
+    "code": "oy",
+    "bigCode": "o",
+    "smallCode": "y",
+    "main": "尤",
+    "variants": [
+      "尢"
+    ]
+  },
+  {
+    "id": "r158",
+    "rank": 158,
+    "code": "io",
+    "bigCode": "i",
+    "smallCode": "o",
+    "main": "舟",
+    "variants": []
+  },
+  {
+    "id": "r159",
+    "rank": 159,
+    "code": "pj",
+    "bigCode": "p",
+    "smallCode": "j",
+    "main": "臼",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r160",
+    "rank": 160,
+    "code": "fw",
+    "bigCode": "f",
+    "smallCode": "w",
+    "main": "亡",
+    "variants": [
+      "亾"
+    ]
+  },
+  {
+    "id": "r161",
+    "rank": 161,
+    "code": "dy",
+    "bigCode": "d",
+    "smallCode": "y",
+    "main": "由",
+    "variants": []
+  },
+  {
+    "id": "r162",
+    "rank": 162,
+    "code": "pc",
+    "bigCode": "p",
+    "smallCode": "c",
+    "main": "长",
+    "variants": [
+      "镸"
+    ]
+  },
+  {
+    "id": "r163",
+    "rank": 163,
+    "code": "qj",
+    "bigCode": "q",
+    "smallCode": "j",
+    "main": "井",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r164",
+    "rank": 164,
+    "code": "iv",
+    "bigCode": "i",
+    "smallCode": "v",
+    "main": "予",
+    "variants": []
+  },
+  {
+    "id": "r165",
+    "rank": 165,
+    "code": "wa",
+    "bigCode": "w",
+    "smallCode": "a",
+    "main": "乍",
+    "variants": []
+  },
+  {
+    "id": "r166",
+    "rank": 166,
+    "code": "nx",
+    "bigCode": "n",
+    "smallCode": "x",
+    "main": "辛",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r167",
+    "rank": 167,
+    "code": "xs",
+    "bigCode": "x",
+    "smallCode": "s",
+    "main": "束",
+    "variants": []
+  },
+  {
+    "id": "r168",
+    "rank": 168,
+    "code": "ki",
+    "bigCode": "k",
+    "smallCode": "i",
+    "main": "㠯",
+    "variants": []
+  },
+  {
+    "id": "r169",
+    "rank": 169,
+    "code": "uy",
+    "bigCode": "u",
+    "smallCode": "y",
+    "main": "廴",
+    "variants": []
+  },
+  {
+    "id": "r170",
+    "rank": 170,
+    "code": "ic",
+    "bigCode": "i",
+    "smallCode": "c",
+    "main": "册",
+    "variants": [
+      "",
+      ""
+    ]
+  },
+  {
+    "id": "r171",
+    "rank": 171,
+    "code": "vn",
+    "bigCode": "v",
+    "smallCode": "n",
+    "main": "乃",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r172",
+    "rank": 172,
+    "code": "vk",
+    "bigCode": "v",
+    "smallCode": "k",
+    "main": "㐄",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r173",
+    "rank": 173,
+    "code": "nf",
+    "bigCode": "n",
+    "smallCode": "f",
+    "main": "甫",
+    "variants": []
+  },
+  {
+    "id": "r174",
+    "rank": 174,
+    "code": "du",
+    "bigCode": "d",
+    "smallCode": "u",
+    "main": "无",
+    "variants": [
+      "旡"
+    ]
+  },
+  {
+    "id": "r175",
+    "rank": 175,
+    "code": "bs",
+    "bigCode": "b",
+    "smallCode": "s",
+    "main": "氏",
+    "variants": []
+  },
+  {
+    "id": "r176",
+    "rank": 176,
+    "code": "zs",
+    "bigCode": "z",
+    "smallCode": "s",
+    "main": "身",
+    "variants": [
+      "㐆"
+    ]
+  },
+  {
+    "id": "r177",
+    "rank": 177,
+    "code": "af",
+    "bigCode": "a",
+    "smallCode": "f",
+    "main": "缶",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r178",
+    "rank": 178,
+    "code": "kh",
+    "bigCode": "k",
+    "smallCode": "h",
+    "main": "亥",
+    "variants": []
+  },
+  {
+    "id": "r179",
+    "rank": 179,
+    "code": "cj",
+    "bigCode": "c",
+    "smallCode": "j",
+    "main": "及",
+    "variants": []
+  },
+  {
+    "id": "r180",
+    "rank": 180,
+    "code": "vm",
+    "bigCode": "v",
+    "smallCode": "m",
+    "main": "毛",
+    "variants": []
+  },
+  {
+    "id": "r181",
+    "rank": 181,
+    "code": "gj",
+    "bigCode": "g",
+    "smallCode": "j",
+    "main": "句",
+    "variants": []
+  },
+  {
+    "id": "r182",
+    "rank": 182,
+    "code": "ci",
+    "bigCode": "c",
+    "smallCode": "i",
+    "main": "支",
+    "variants": []
+  },
+  {
+    "id": "r183",
+    "rank": 183,
+    "code": "ai",
+    "bigCode": "a",
+    "smallCode": "i",
+    "main": "乙",
+    "variants": []
+  },
+  {
+    "id": "r184",
+    "rank": 184,
+    "code": "ts",
+    "bigCode": "t",
+    "smallCode": "s",
+    "main": "三",
+    "variants": []
+  },
+  {
+    "id": "r185",
+    "rank": 185,
+    "code": "wu",
+    "bigCode": "w",
+    "smallCode": "u",
+    "main": "五",
+    "variants": []
+  },
+  {
+    "id": "r186",
+    "rank": 186,
+    "code": "ri",
+    "bigCode": "r",
+    "smallCode": "i",
+    "main": "之",
+    "variants": []
+  },
+  {
+    "id": "r187",
+    "rank": 187,
+    "code": "ml",
+    "bigCode": "m",
+    "smallCode": "l",
+    "main": "两",
+    "variants": []
+  },
+  {
+    "id": "r188",
+    "rank": 188,
+    "code": "jd",
+    "bigCode": "j",
+    "smallCode": "d",
+    "main": "斗",
+    "variants": []
+  },
+  {
+    "id": "r189",
+    "rank": 189,
+    "code": "zh",
+    "bigCode": "z",
+    "smallCode": "h",
+    "main": "虎",
+    "variants": [
+      "虍"
+    ]
+  },
+  {
+    "id": "r190",
+    "rank": 190,
+    "code": "px",
+    "bigCode": "p",
+    "smallCode": "x",
+    "main": "行",
+    "variants": []
+  },
+  {
+    "id": "r191",
+    "rank": 191,
+    "code": "zd",
+    "bigCode": "z",
+    "smallCode": "d",
+    "main": "豆",
+    "variants": []
+  },
+  {
+    "id": "r192",
+    "rank": 192,
+    "code": "hg",
+    "bigCode": "h",
+    "smallCode": "g",
+    "main": "谷",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r193",
+    "rank": 193,
+    "code": "tg",
+    "bigCode": "t",
+    "smallCode": "g",
+    "main": "革",
+    "variants": []
+  },
+  {
+    "id": "r194",
+    "rank": 194,
+    "code": "ag",
+    "bigCode": "a",
+    "smallCode": "g",
+    "main": "鬼",
+    "variants": []
+  },
+  {
+    "id": "r195",
+    "rank": 195,
+    "code": "bk",
+    "bigCode": "b",
+    "smallCode": "k",
+    "main": "",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r196",
+    "rank": 196,
+    "code": "ly",
+    "bigCode": "l",
+    "smallCode": "y",
+    "main": "牙",
+    "variants": []
+  },
+  {
+    "id": "r197",
+    "rank": 197,
+    "code": "tl",
+    "bigCode": "t",
+    "smallCode": "l",
+    "main": "龙",
+    "variants": []
+  },
+  {
+    "id": "r198",
+    "rank": 198,
+    "code": "bm",
+    "bigCode": "b",
+    "smallCode": "m",
+    "main": "卯",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r199",
+    "rank": 199,
+    "code": "vq",
+    "bigCode": "v",
+    "smallCode": "q",
+    "main": "气",
+    "variants": []
+  },
+  {
+    "id": "r200",
+    "rank": 200,
+    "code": "gw",
+    "bigCode": "g",
+    "smallCode": "w",
+    "main": "韦",
+    "variants": []
+  },
+  {
+    "id": "r201",
+    "rank": 201,
+    "code": "ph",
+    "bigCode": "p",
+    "smallCode": "h",
+    "main": "黑",
+    "variants": []
+  },
+  {
+    "id": "r202",
+    "rank": 202,
+    "code": "wt",
+    "bigCode": "w",
+    "smallCode": "t",
+    "main": "兔",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r203",
+    "rank": 203,
+    "code": "hu",
+    "bigCode": "h",
+    "smallCode": "u",
+    "main": "壴",
+    "variants": []
+  },
+  {
+    "id": "r204",
+    "rank": 204,
+    "code": "zm",
+    "bigCode": "z",
+    "smallCode": "m",
+    "main": "麻",
+    "variants": []
+  },
+  {
+    "id": "r205",
+    "rank": 205,
+    "code": "jl",
+    "bigCode": "j",
+    "smallCode": "l",
+    "main": "仑",
+    "variants": [
+      "侖"
+    ]
+  },
+  {
+    "id": "r206",
+    "rank": 206,
+    "code": "fc",
+    "bigCode": "f",
+    "smallCode": "c",
+    "main": "辰",
+    "variants": []
+  },
+  {
+    "id": "r207",
+    "rank": 207,
+    "code": "mg",
+    "bigCode": "m",
+    "smallCode": "g",
+    "main": "光",
+    "variants": []
+  },
+  {
+    "id": "r208",
+    "rank": 208,
+    "code": "wx",
+    "bigCode": "w",
+    "smallCode": "x",
+    "main": "象",
+    "variants": []
+  },
+  {
+    "id": "r209",
+    "rank": 209,
+    "code": "qq",
+    "bigCode": "q",
+    "smallCode": "q",
+    "main": "齐",
+    "variants": []
+  },
+  {
+    "id": "r210",
+    "rank": 210,
+    "code": "ij",
+    "bigCode": "i",
+    "smallCode": "j",
+    "main": "丩",
+    "variants": []
+  },
+  {
+    "id": "r211",
+    "rank": 211,
+    "code": "dm",
+    "bigCode": "d",
+    "smallCode": "m",
+    "main": "民",
+    "variants": []
+  },
+  {
+    "id": "r212",
+    "rank": 212,
+    "code": "yq",
+    "bigCode": "y",
+    "smallCode": "q",
+    "main": "曲",
+    "variants": []
+  },
+  {
+    "id": "r213",
+    "rank": 213,
+    "code": "bm",
+    "bigCode": "b",
+    "smallCode": "m",
+    "main": "面",
+    "variants": []
+  },
+  {
+    "id": "r214",
+    "rank": 214,
+    "code": "qc",
+    "bigCode": "q",
+    "smallCode": "c",
+    "main": "臣",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r215",
+    "rank": 215,
+    "code": "fg",
+    "bigCode": "f",
+    "smallCode": "g",
+    "main": "骨",
+    "variants": [
+      "冎"
+    ]
+  },
+  {
+    "id": "r216",
+    "rank": 216,
+    "code": "vi",
+    "bigCode": "v",
+    "smallCode": "i",
+    "main": "已",
+    "variants": []
+  },
+  {
+    "id": "r217",
+    "rank": 217,
+    "code": "nh",
+    "bigCode": "n",
+    "smallCode": "h",
+    "main": "黄",
+    "variants": []
+  },
+  {
+    "id": "r218",
+    "rank": 218,
+    "code": "al",
+    "bigCode": "a",
+    "smallCode": "l",
+    "main": "耒",
+    "variants": []
+  },
+  {
+    "id": "r219",
+    "rank": 219,
+    "code": "yg",
+    "bigCode": "y",
+    "smallCode": "g",
+    "main": "瓜",
+    "variants": []
+  },
+  {
+    "id": "r220",
+    "rank": 220,
+    "code": "sj",
+    "bigCode": "s",
+    "smallCode": "j",
+    "main": "甲",
+    "variants": []
+  },
+  {
+    "id": "r221",
+    "rank": 221,
+    "code": "rw",
+    "bigCode": "r",
+    "smallCode": "w",
+    "main": "瓦",
+    "variants": []
+  },
+  {
+    "id": "r222",
+    "rank": 222,
+    "code": "ls",
+    "bigCode": "l",
+    "smallCode": "s",
+    "main": "卅",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r223",
+    "rank": 223,
+    "code": "ju",
+    "bigCode": "j",
+    "smallCode": "u",
+    "main": "入",
+    "variants": []
+  },
+  {
+    "id": "r224",
+    "rank": 224,
+    "code": "fb",
+    "bigCode": "f",
+    "smallCode": "b",
+    "main": "㡀",
+    "variants": []
+  },
+  {
+    "id": "r225",
+    "rank": 225,
+    "code": "lc",
+    "bigCode": "l",
+    "smallCode": "c",
+    "main": "齿",
+    "variants": []
+  },
+  {
+    "id": "r226",
+    "rank": 226,
+    "code": "xl",
+    "bigCode": "x",
+    "smallCode": "l",
+    "main": "鹿",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r227",
+    "rank": 227,
+    "code": "cf",
+    "bigCode": "c",
+    "smallCode": "f",
+    "main": "飞",
+    "variants": []
+  },
+  {
+    "id": "r228",
+    "rank": 228,
+    "code": "ng",
+    "bigCode": "n",
+    "smallCode": "g",
+    "main": "鬲",
+    "variants": []
+  },
+  {
+    "id": "r229",
+    "rank": 229,
+    "code": "mi",
+    "bigCode": "m",
+    "smallCode": "i",
+    "main": "豸",
+    "variants": []
+  },
+  {
+    "id": "r230",
+    "rank": 230,
+    "code": "ix",
+    "bigCode": "i",
+    "smallCode": "x",
+    "main": "乡",
+    "variants": []
+  },
+  {
+    "id": "r231",
+    "rank": 231,
+    "code": "ku",
+    "bigCode": "k",
+    "smallCode": "u",
+    "main": "毋",
+    "variants": [
+      "毌"
+    ]
+  },
+  {
+    "id": "r232",
+    "rank": 232,
+    "code": "xu",
+    "bigCode": "x",
+    "smallCode": "u",
+    "main": "乌",
+    "variants": []
+  },
+  {
+    "id": "r233",
+    "rank": 233,
+    "code": "zx",
+    "bigCode": "z",
+    "smallCode": "x",
+    "main": "习",
+    "variants": []
+  },
+  {
+    "id": "r234",
+    "rank": 234,
+    "code": "ps",
+    "bigCode": "p",
+    "smallCode": "s",
+    "main": "鼠",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r235",
+    "rank": 235,
+    "code": "dm",
+    "bigCode": "d",
+    "smallCode": "m",
+    "main": "黾",
+    "variants": []
+  },
+  {
+    "id": "r236",
+    "rank": 236,
+    "code": "lx",
+    "bigCode": "l",
+    "smallCode": "x",
+    "main": "卌",
+    "variants": []
+  },
+  {
+    "id": "r237",
+    "rank": 237,
+    "code": "bl",
+    "bigCode": "b",
+    "smallCode": "l",
+    "main": "卵",
+    "variants": []
+  },
+  {
+    "id": "r238",
+    "rank": 238,
+    "code": "wg",
+    "bigCode": "w",
+    "smallCode": "g",
+    "main": "龟",
+    "variants": []
+  },
+  {
+    "id": "r239",
+    "rank": 239,
+    "code": "tv",
+    "bigCode": "t",
+    "smallCode": "v",
+    "main": "雨",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r240",
+    "rank": 240,
+    "code": "yb",
+    "bigCode": "y",
+    "smallCode": "b",
+    "main": "卜",
+    "variants": [
+      ""
+    ]
+  },
+  {
+    "id": "r241",
+    "rank": 241,
+    "code": "vr",
+    "bigCode": "v",
+    "smallCode": "r",
+    "main": "禸",
+    "variants": [
+      ""
+    ]
+  }
+]
