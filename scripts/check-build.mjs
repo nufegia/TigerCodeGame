@@ -33,6 +33,12 @@ for (let i = 0; i < 10; i++) {
 for (const match of js.matchAll(/\b((?:boss|bg-dojo|enemy)-[\w-]+\.gif)/g)) {
   asset(base + 'sprites/' + match[1]);
 }
+const trailer = read('trailer/index.html');
+for (const match of trailer.matchAll(/(?:poster|src)="([^"]+)"/g)) {
+  const url = new URL(match[1], 'https://example.org' + base + 'trailer/');
+  asset(url.pathname);
+}
+assert.ok(trailer.includes('tiger-code-game.mp4'));
 const rows = JSON.parse(read('data/tigerFullDict.json'));
 const codes = new Map(rows.map(([char, code]) => [char, code]));
 assert.equal(codes.size, rows.length, 'Duplicate dictionary character');

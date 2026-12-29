@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#191628">
+    <meta name="description" content="40 秒实机演示。从一声误按到二十连击，看看阿虎怎样陪你练会一对易混字根。">
+    <title>再来一局！ · 虎码乐园宣传片</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <style>
+      * { box-sizing: border-box }
+      body { display: grid; place-items: center; min-height: 100svh; margin: 0; background: #191628; color: #fffbeb; font-family: system-ui, sans-serif }
+      main { width: min(1152px, 94vw, calc((100svh - 144px) * 16 / 9)); margin: 0 auto; padding: 24px 0 }
+      header, footer, a { display: flex; align-items: center; gap: 10px }
+      header, footer { justify-content: space-between }
+      a { color: inherit; font-weight: 700; text-decoration: none }
+      a:hover { text-decoration: underline }
+      a:focus-visible { outline: 3px solid white; outline-offset: 4px }
+      header { font-size: clamp(18px, 3vw, 23px) }
+      .play { background: #ffd138; color: #251c30; border-radius: 12px; padding: 8px 18px; font-size: 16px; box-shadow: 0 4px #d98312 }
+      video { display: block; background: #100f19; width: 100%; aspect-ratio: 16/9; margin: 18px 0; border-radius: 16px; box-shadow: 0 14px 40px #08061550 }
+      footer { font-size: 14px; color: #d2cde4 }
+      @media (max-width: 700px) {
+        main { width: 94vw; padding: 16px 0 }
+        video { border-radius: 9px }
+      }
+      @media (max-height: 490px) and (orientation: landscape) {
+        main { width: min(100%, 177.77svh); padding: 0; display: flex; flex-direction: column }
+        video { order: -1; margin: 0 0 18px; border-radius: 0 }
+        footer, header { padding: 0 12px 20px }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="../"><img width="36" height="36" src="../favicon.svg" alt="">虎码乐园</a>
+        <a class="play" href="../">立即开玩 →</a>
+      </header>
+      <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="虎码乐园实机宣传片《再来一局！》，含中文字幕与游戏原声" src="tiger-code-game.mp4">
+        <a href="tiger-code-game.mp4">下载宣传片</a>
+      </video>
+      <footer>
+        <span>再来一局！ · 00:40</span>
+        <a href="tiger-code-game.mp4" download>下载 MP4 ↓</a>
+      </footer>
+    </main>
+  </body>
+</html>
