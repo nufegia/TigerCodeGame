@@ -17,7 +17,7 @@ const html = read('index.html');
 const urls = [...html.matchAll(/(?:href|src)="(\/[^"]+)"/g)].map(m => asset(m[1]));
 const js = urls.filter(url => url.endsWith('.js')).map(read).join('\n');
 const css = urls.filter(url => url.endsWith('.css')).map(read).join('\n');
-for (const prefix of ['sprites/', 'weapons/', 'data/tigerFullDict.json']) {
+for (const prefix of ['sprites/', 'weapons/', 'data/tigerFullDict.json', 'data/pinyinIndex.json']) {
   assert.ok(js.includes(base + prefix), `Missing path: ${base + prefix}`);
 }
 for (const match of css.matchAll(/url\(["']?(\/[^)"']+)/g)) asset(match[1]);
